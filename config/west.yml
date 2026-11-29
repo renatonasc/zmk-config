@@ -19,11 +19,13 @@ manifest:
     # nice_view_gem
     - name: nice-view-gem
       remote: m165437
-      revision: main
+      # pre-Zephyr 4.1 (compatible with ZMK v0.3)
+      revision: 7794ebf
     # dongle_display
     - name: zmk-dongle-display
       remote: englmaxi
-      revision: main
+      # pre-Zephyr 4.1 (compatible with ZMK v0.3)
+      revision: c6c4be1
     # nice_oled
     - name: zmk-nice-oled
       remote: mctechnology17
