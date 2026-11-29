@@ -1,3 +1,4 @@
+#include <dt-bindings/gpio/gpio.h>
 #include <dt-bindings/led/led.h>
 
 &pinctrl {
@@ -41,6 +42,10 @@
             LED_COLOR_ID_BLUE
         >;
     };
+};
+
+nice_view_spi: &spi0 {
+    cs-gpios = <&pro_micro 0 GPIO_ACTIVE_HIGH>;
 };
 
 / {
