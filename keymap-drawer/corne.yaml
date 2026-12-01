@@ -1,90 +1,92 @@
 layout: {zmk_keyboard: corne}
 layers:
-  BAS: [↹, Q, W, E, R, T, Y, U, I, O, P, '$$mdi:backspace-outline$$', '$$mdi:apple-keyboard-control$$', A, S, D, F, G, H, J, K, L, ;, '''', '$$mdi:apple-keyboard-shift$$',
-    Z, X, C, V, B, N, M, ',', ., /, Esc, '$$mdi:apple-keyboard-command$$', LOW, ␣, ⏎, RAI, '$$mdi:apple-keyboard-option$$']
+  BAS:
+  - [↹, Q, W, E, R, T, Y, U, I, O]
+  - [P, '$$mdi:backspace-outline$$', '$$mdi:apple-keyboard-control$$', A, S, D, F, G, H, J]
+  - [K, L, ;, '''', '$$mdi:apple-keyboard-shift$$', Z, X, C, V, B]
+  - [N, M, ',', ., /, Esc, '$$mdi:apple-keyboard-command$$', LOW, ␣, ⏎]
+  - [RAI, '$$mdi:apple-keyboard-option$$']
   LOW:
-  - ↹
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - $$mdi:backspace-outline$$
-  - BT CLR
-  - BT 1
-  - BT 2
-  - BT 3
-  - BT 4
-  - BT 5
-  - ←
-  - ↓
-  - ↑
-  - →
-  - Gui+␣
-  - Gui+Sft+4
-  - $$mdi:apple-keyboard-shift$$
-  - MUTE
-  - Vol Down
-  - Vol Up
-  - BRI DN
-  - BRI UP
-  - Ctl+←
-  - Ctl+↓
-  - Ctl+↑
-  - Ctl+→
-  - ⏮️
-  - ⏭️
-  - $$mdi:apple-keyboard-command$$
-  - {type: held}
-  - ␣
-  - ⏎
-  - {t: ▽, type: trans}
-  - ⏯
+  - [↹, '1', '2', '3', '4', '5', '6', '7', '8', '9']
+  - ['0', '$$mdi:backspace-outline$$', Gui+Ctl+Sft+4, BT 1, BT 2, BT 3, BT 4, BT CLR, ←, ↓]
+  - [↑, →, Gui+␣, Gui+Sft+4, '$$mdi:apple-keyboard-shift$$', MUTE, Vol Down, Vol Up, BRI DN, BRI UP]
+  - - Ctl+←
+    - Ctl+↓
+    - Ctl+↑
+    - Ctl+→
+    - ⏮️
+    - ⏭️
+    - $$mdi:apple-keyboard-command$$
+    - {type: held}
+    - ␣
+    - ⏎
+  - - {t: ▽, type: trans}
+    - ⏯
   RAI:
-  - ↹
-  - '!'
-  - '@'
-  - '#'
-  - $
-  - '%'
-  - ^
-  - AMPS
-  - KP MULTIPLY
-  - (
-  - )
-  - $$mdi:backspace-outline$$
-  - $$mdi:apple-keyboard-control$$
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '-'
-  - '='
-  - '['
-  - ']'
-  - \
-  - '`'
-  - $$mdi:apple-keyboard-shift$$
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - _
-  - +
-  - '{'
-  - '}'
-  - '|'
-  - '~'
-  - $$mdi:apple-keyboard-command$$
-  - '&studio_unlock'
-  - ␣
-  - ⏎
-  - {t: '&studio_unlock', type: held}
-  - $$mdi:apple-keyboard-option$$
+  - [↹, '!', '@', '#', $, '%', ^, AMPS, KP MULTIPLY, (]
+  - - )
+    - $$mdi:backspace-outline$$
+    - $$mdi:apple-keyboard-control$$
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '-'
+    - '='
+  - - '['
+    - ']'
+    - \
+    - '`'
+    - $$mdi:apple-keyboard-shift$$
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - [_, +, '{', '}', '|', '~', '$$mdi:apple-keyboard-command$$', '&studio_unlock', ␣, ⏎]
+  - - {t: '&studio_unlock', type: held}
+    - $$mdi:apple-keyboard-option$$
+  MSE:
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '&mmv MOVE_UP'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '&mkp LCLK'
+    - '&mkp RCLK'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '&mmv MOVE_LEFT'
+    - '&mmv MOVE_DOWN'
+    - '&mmv MOVE_RIGHT'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '&mmv MOVE_LEFT'
+    - '&mmv MOVE_UP'
+  - - '&mmv MOVE_DOWN'
+    - '&mmv MOVE_RIGHT'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - '&msc SCRL_UP'
+    - '&msc SCRL_DOWN'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - '&mkp MCLK'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {type: held}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {type: held}
+    - {t: ▽, type: trans}
